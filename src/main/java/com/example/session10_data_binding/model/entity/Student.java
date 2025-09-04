@@ -1,4 +1,4 @@
-package com.example.session10_data_binding.model;
+package com.example.session10_data_binding.model.entity;
 
 import lombok.*;
 

@@ -46,6 +46,7 @@ public class AppConfig {
         properties.put("hibernate.show_sql", "true");
         properties.put("hibernate.format_sql", "true");
         properties.put("hibernate.hbm2ddl.auto", "update");
+        properties.put("javax.persistence.validation.mode", "none");
         sessionFactory.setHibernateProperties(properties);
 
         try {

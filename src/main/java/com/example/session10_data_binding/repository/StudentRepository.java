@@ -1,6 +1,6 @@
 package com.example.session10_data_binding.repository;
 
-import com.example.session10_data_binding.model.Student;
+import com.example.session10_data_binding.model.entity.Student;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;

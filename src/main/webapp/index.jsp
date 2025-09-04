@@ -6,7 +6,7 @@
 </head>
 <body>
 <button> <a href="students">Quản lý học sinh </a> </button>
-<button> <a href="">Quản lý khách hàng </a> </button>
+<button> <a href="customers">Quản lý khách hàng </a> </button>
 
 </body>
 </html>

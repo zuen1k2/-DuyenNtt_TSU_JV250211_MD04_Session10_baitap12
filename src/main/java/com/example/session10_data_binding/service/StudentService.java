@@ -1,6 +1,6 @@
 package com.example.session10_data_binding.service;
 
-import com.example.session10_data_binding.model.Student;
+import com.example.session10_data_binding.model.entity.Student;
 import com.example.session10_data_binding.model.dto.StudentDTO;
 import com.example.session10_data_binding.repository.StudentRepository;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -50,4 +50,5 @@ public class StudentService {
             return "Không tìm thấy học sinh  !";
         }
     }
+
 }
